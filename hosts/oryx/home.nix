@@ -8,6 +8,7 @@
     ../../modules/home/dev/neovim/neovim.nix
     ../../modules/home/dev/opencode
     ../../modules/home/dev/tmux.nix
+    ../../modules/home/desktop/aerospace/aerospace.nix
   ];
 
   home = {
@@ -20,6 +21,7 @@
     zsh.enable = true;
     btop.enable = true;
     alacritty.enable = true;
+    aerospace.enable = true;
     neovim.enable = true;
     tmux = {
       enable = true;
