@@ -4,7 +4,7 @@
 { lib }:
 
 let
-  workspaces = map toString (lib.range 1 5);
+  workspaces = map toString (lib.range 0 9);
 
   # Workspaces
   workspaceBinds = lib.listToAttrs (
@@ -17,6 +17,10 @@ in
 
 {
   mode.main.binding = workspaceBinds // {
+
+    # Apps
+    alt-cmd-q = "exec-and-forget open -na Alacritty";
+    alt-cmd-b = "exec-and-forget open -na 'Brave Browser' --args --new-window";
 
     # Window management
     alt-cmd-w = "close";

@@ -34,6 +34,9 @@
     # };
   };
 
+  # Alacritty font size
+  programs.alacritty.settings.font.size = 16;
+
   # CLI packages
   home.packages = with pkgs; [
     wget

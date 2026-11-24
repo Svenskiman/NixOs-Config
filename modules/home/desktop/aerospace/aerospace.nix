@@ -16,6 +16,7 @@
       launchd.enable = true;
 
       settings = lib.mkMerge [
+        { config-version = 2; }
         (import ./looknfeel.nix)
         (import ./bindings.nix { inherit lib; })
         (import ./windowrules.nix { inherit lib; })
