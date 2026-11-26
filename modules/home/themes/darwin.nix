@@ -1,5 +1,4 @@
 # macOS theme switching --
-# The Linux default.nix pulls in Wayland-only targets, so Darwin hosts import this instead.
 
 { lib, config, ... }:
 
@@ -8,16 +7,31 @@
     ./schema.nix
     ./theme-switcher.nix
     ./targets/wallpaper.nix
+    ./targets/alacritty.nix
+    ./targets/btop.nix
+    ./targets/kiro.nix
   ];
 
   config = {
-    # nix-theme-set needs ~/.config/themes/<name> to exist.
-    # On Linux the app targets create it; here a marker file does, until more targets are added.
-    xdg.configFile = lib.listToAttrs (
-      map (theme: {
-        name = "themes/${theme.name}/name";
-        value.text = theme.name;
-      }) config.myModules.themes.definitions
-    );
+    # Seed colors.toml / current.theme from the active theme if missing
+    home.activation.seedThemeFiles = lib.hm.dag.entryAfter [ "linkGeneration" ] ''
+      THEME=$(cat "$HOME/.local/state/theme/active-theme" 2>/dev/null || echo "${(builtins.head config.myModules.themes.definitions).name}")
+      THEME_DIR="$HOME/.config/themes/$THEME"
+
+      seed() {
+        if [ ! -e "$2" ] && [ -f "$1" ]; then
+          run mkdir -p "$(dirname "$2")"
+          run cp "$1" "$2"
+          run chmod 644 "$2"
+        fi
+      }
+
+      ${lib.optionalString config.myModules.alacritty.enable ''
+        seed "$THEME_DIR/alacritty.toml" "$HOME/.config/alacritty/colors.toml"
+      ''}
+      ${lib.optionalString config.myModules.btop.enable ''
+        seed "$THEME_DIR/btop.theme" "$HOME/.config/btop/themes/current.theme"
+      ''}
+    '';
   };
 }

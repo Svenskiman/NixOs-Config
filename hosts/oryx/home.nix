@@ -25,7 +25,6 @@
     alacritty.enable = true;
     aerospace.enable = true;
     wallpaper.enable = true;
-    # Theme switching: only Nord and Gruvbox on Oryx for now
     themes.definitions = [
       (import ../../modules/home/themes/definitions/nord.nix)
       (import ../../modules/home/themes/definitions/gruvbox.nix)

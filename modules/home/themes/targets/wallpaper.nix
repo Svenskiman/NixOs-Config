@@ -15,8 +15,7 @@ let
         awww img "$FIRST_WALLPAPER" --transition-type fade
       '';
 
-      # macOS: System Events sets the picture on every display (current Space only).
-      # First run asks to let your terminal control System Events.
+      # macOS: System Events sets the picture on every display
       macos = ''
         /usr/bin/osascript - "$FIRST_WALLPAPER" <<'EOF'
         on run argv
