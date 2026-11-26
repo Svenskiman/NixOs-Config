@@ -9,6 +9,8 @@
     ../../modules/home/dev/opencode
     ../../modules/home/dev/tmux.nix
     ../../modules/home/desktop/aerospace/aerospace.nix
+    ../../modules/home/services/wallpaper.nix
+    ../../modules/home/themes/darwin.nix
   ];
 
   home = {
@@ -22,6 +24,12 @@
     btop.enable = true;
     alacritty.enable = true;
     aerospace.enable = true;
+    wallpaper.enable = true;
+    # Theme switching: only Nord and Gruvbox on Oryx for now
+    themes.definitions = [
+      (import ../../modules/home/themes/definitions/nord.nix)
+      (import ../../modules/home/themes/definitions/gruvbox.nix)
+    ];
     neovim.enable = true;
     tmux = {
       enable = true;
