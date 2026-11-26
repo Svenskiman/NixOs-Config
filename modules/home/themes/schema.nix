@@ -67,6 +67,14 @@ let
     };
   };
 
+  # JetBrains theme plugin IDs — UI theme (themeProvider id) and editor colour scheme name.
+  jetbrainsType = lib.types.submodule {
+    options = {
+      themeId = lib.mkOption { type = lib.types.str; };
+      scheme = lib.mkOption { type = lib.types.str; };
+    };
+  };
+
   themeType = lib.types.submodule (
     { config, ... }:
     {
@@ -84,6 +92,10 @@ let
         };
         vscode = lib.mkOption {
           type = lib.types.nullOr vscodeType;
+          default = null;
+        };
+        jetbrains = lib.mkOption {
+          type = lib.types.nullOr jetbrainsType;
           default = null;
         };
       };

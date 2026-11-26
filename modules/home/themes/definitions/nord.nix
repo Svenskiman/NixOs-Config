@@ -9,6 +9,12 @@
     settings = { };
   };
 
+  # "Nord" plugin (arcticicestudio)
+  jetbrains = {
+    themeId = "1324eea6-b737-4305-8a73-14af69073eae";
+    scheme = "Nord";
+  };
+
   colors = {
     background = "#2E3440"; # nord0
     foreground = "#D8DEE9"; # nord4

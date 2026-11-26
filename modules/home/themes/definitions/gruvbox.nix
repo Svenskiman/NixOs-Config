@@ -9,6 +9,12 @@
     settings = { };
   };
 
+  # "Gruvbox Theme" plugin (Vincent P), Dark Medium
+  jetbrains = {
+    themeId = "21e54412-e514-4787-83b8-7f63ccc90eb1";
+    scheme = "Gruvbox Dark Medium";
+  };
+
   colors = {
     background = "#282828";
     foreground = "#E2CCA9";

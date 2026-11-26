@@ -10,6 +10,7 @@
     ./targets/alacritty.nix
     ./targets/btop.nix
     ./targets/kiro.nix
+    ./targets/jetbrains.nix
   ];
 
   config = {
