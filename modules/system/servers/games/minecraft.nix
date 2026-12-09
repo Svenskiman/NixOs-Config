@@ -146,7 +146,7 @@ in
           OPS = "BodaciosBaryonyx";
           ENABLE_WHITELIST = "true";
           ENFORCE_WHITELIST = "true";
-          WHITELIST = "BodaciosBaryonyx,umbald,H2ouk,Charung,lord_slippy,Truhero123";
+          WHITELIST = "BodaciosBaryonyx,H2ouk,Charung,lord_slippy,Truhero123,westernengine04,Mabbs_";
         };
         extraOptions = [ "--stop-timeout=60" ];
       };
