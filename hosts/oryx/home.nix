@@ -54,7 +54,7 @@
     pyenv
     postgresql
     nodejs_24
-    uv
+    # uv - managed via Homebrew for faster updates
   ];
 
   home.file.".npmrc".text = ''prefix=${config.home.homeDirectory}/.npm-global'';

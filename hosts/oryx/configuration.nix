@@ -20,7 +20,7 @@
     macSettings.enable = true;
     homebrew = {
       enable = true;
-      brews = [ "ddev/ddev/ddev" ];
+      brews = [ "ddev/ddev/ddev" "uv" ];
       casks = [
         "alacritty"
         "discord"
