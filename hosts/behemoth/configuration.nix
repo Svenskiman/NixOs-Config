@@ -43,8 +43,6 @@
         contextLength = 262144;
         maxOutputTokens = 32768;
       };
-
-      hermes.enable = false;
     };
 
     displayManager.sddm.enable = true;

@@ -75,8 +75,7 @@ Not managed by this repo. DGX Spark serving AI models.
 │   │   │   ├── display-manager.nix
 │   │   │   ├── portals.nix
 │   │   │   └── ai/
-│   │   │       ├── model-schema.nix  # myModules.ai.remote options
-│   │   │       └── hermes.nix       
+│   │   │       └── model-schema.nix  # myModules.ai.remote options
 │   │   └── servers/
 │   │       └── games/
 │   │           ├── minecraft.nix
@@ -157,5 +156,4 @@ The **theme system** (`modules/home/themes/`) defines a structured `themeType` a
 | `walker` | Application launcher |
 | `silentSDDM` | Minimal SDDM theme |
 | `lazyvim` | LazyVim Neovim distribution |
-| `hermes-agent` | NousResearch Hermes AI agent + NixOS module |
 | `flake-compat` | Used to fetch hyprland-preview-share-picker |

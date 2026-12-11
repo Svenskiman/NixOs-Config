@@ -30,10 +30,6 @@
       url = "github:pfassina/lazyvim-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    hermes-agent = {
-      url = "github:NousResearch/hermes-agent";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     flake-compat.url = "github:edolstra/flake-compat";
 
     nix-darwin = {
@@ -55,7 +51,6 @@
       flake-compat,
       sops-nix,
       lazyvim,
-      hermes-agent,
       nix-darwin,
       nix-homebrew,
       ...
@@ -105,7 +100,6 @@
             nix-flatpak.nixosModules.nix-flatpak
             silentSDDM.nixosModules.default
             sops-nix.nixosModules.sops
-            hermes-agent.nixosModules.default
             {
               home-manager = {
                 useGlobalPkgs = true;
