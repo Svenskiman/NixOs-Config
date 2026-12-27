@@ -21,6 +21,7 @@
   myModules.networking.enable = true;
   myModules.networking.backend = "networkmanager";
   myModules.vpn.mullvad.enable = true;
+  myModules.tailscale.enable = true;
   myModules.docker.enable = true;
   myModules.audio.enable = true;
   myModules.bluetooth.enable = true;
