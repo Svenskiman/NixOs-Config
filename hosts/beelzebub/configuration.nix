@@ -19,6 +19,7 @@
   myModules.plymouth.enable = true;
 
   myModules.networking.enable = true;
+  myModules.networking.backend = "networkmanager";
   myModules.vpn.mullvad.enable = true;
   myModules.docker.enable = true;
   myModules.audio.enable = true;

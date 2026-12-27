@@ -85,7 +85,10 @@
                 users.svenski = import ./hosts/beelzebub/home.nix;
                 backupFileExtension = "backup";
                 extraSpecialArgs = { inherit inputs hyprland-preview-share-picker; };
-                sharedModules = [ walker.homeManagerModules.default ];
+                sharedModules = [
+                  walker.homeManagerModules.default
+                  lazyvim.homeManagerModules.default
+                ];
               };
             }
           ];

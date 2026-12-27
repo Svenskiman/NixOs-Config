@@ -45,6 +45,8 @@
 
   # Desktop environment
   myModules.desktop.enable = true;
+  myModules.eww.enable = false;
+  myModules.quickshell.enable = true;
 
   # Dev environment
   myModules.direnv.enable = true;
