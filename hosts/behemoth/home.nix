@@ -109,7 +109,7 @@
     };
 
     # Games
-    prismlauncher.enable = true;
+    gaming.enable = true;
 
     # Scripts
     scripts = {
