@@ -5,6 +5,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./drives.nix
     ./../../modules/system/default.nix
     ./../../modules/system/services/display-manager.nix
   ];
