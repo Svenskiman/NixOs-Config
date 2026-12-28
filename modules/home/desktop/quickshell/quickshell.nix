@@ -33,6 +33,7 @@ in
 {
   options = {
     myModules.quickshell.enable = lib.mkEnableOption "Quickshell";
+    myModules.quickshell.battery.enable = lib.mkEnableOption "Battery widget in the Quickshell bar";
   };
 
   config = lib.mkIf config.myModules.quickshell.enable {
@@ -44,5 +45,9 @@ in
     ];
 
     xdg.configFile."quickshell/${configName}".source = config.lib.file.mkOutOfStoreSymlink qmlSource;
+
+    xdg.configFile."quickshell/${configName}-settings.json".text = builtins.toJSON {
+      batteryEnabled = config.myModules.quickshell.battery.enable;
+    };
   };
 }

@@ -49,6 +49,11 @@ PanelWindow {
                 Bluetooth {}
                 Audio {}
             }
+
+            Pill {
+                visible: Settings.batteryEnabled
+                Battery {}
+            }
         }
     }
 
