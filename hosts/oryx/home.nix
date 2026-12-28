@@ -6,7 +6,6 @@
     ../../modules/home/apps/btop.nix
     ../../modules/home/apps/alacritty.nix
     ../../modules/home/dev/neovim/neovim.nix
-    ../../modules/home/dev/opencode
     ../../modules/home/dev/tmux.nix
     ../../modules/home/desktop/aerospace/aerospace.nix
     ../../modules/home/services/wallpaper.nix
@@ -34,11 +33,6 @@
       enable = true;
       privateScripts.enable = true;
     };
-    # opencode = {
-    #   enable = true;
-    #   # Create acp.json
-    #   jetbrains.enable = true;
-    # };
   };
 
   # Alacritty font size
