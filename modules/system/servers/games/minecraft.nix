@@ -153,7 +153,8 @@ in
 
       # Ensure the data dir is owned by shrike (Docker would otherwise create it as root),
       # then drop in the Nix-managed Fahare config before the container starts.
-      # Starting this server stops the friends server (they share port 38079), and vice versa.
+      # Starting this server stops the friends server (the two are mutually exclusive;
+      # friends publishes port 38079 and Fahare publishes port 25566), and vice versa.
       systemd.services.docker-mc-fahare = {
         conflicts = [ "docker-mc-friends.service" ];
         preStart = lib.mkBefore ''
