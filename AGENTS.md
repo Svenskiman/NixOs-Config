@@ -21,7 +21,7 @@ Known: `nix flake check` fails on beelzebub with an unresolved cause (not the la
 
 ## Boundaries
 - Never hand-edit `hosts/*/hardware-configuration.nix` — auto-generated and ignored via `statix.toml`.
-- `hosts/behemoth/secrets.yaml` and `hosts/hyperion/secrets.yaml` are sops-age encrypted. Only edit via `sops hosts/<host>/secrets.yaml`; never commit decrypted content. Don't add a secrets.yaml elsewhere without a matching `creation_rules` entry in `.sops.yaml`. sops-nix is actively configured only on hyperion (`myModules.secrets.enable = true` plus declared secrets); behemoth sets `sops.defaultSopsFile` but declares no secrets, so its sops config and `secrets.yaml` are inert.
+- Only `hosts/hyperion/secrets.yaml` is sops-age encrypted. Only edit via `sops hosts/hyperion/secrets.yaml`; never commit decrypted content. Don't add a secrets.yaml elsewhere without a matching `creation_rules` entry in `.sops.yaml`. sops-nix is configured only on hyperion (`myModules.secrets.enable = true`, `sops-nix.nixosModules.sops`, and declared secrets).
 - Don't run `nixos-rebuild` for Linux hosts from this Mac — deploy on the target machine.
 - `flake.lock` is committed.
 

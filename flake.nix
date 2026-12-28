@@ -101,7 +101,6 @@
             home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
             silentSDDM.nixosModules.default
-            sops-nix.nixosModules.sops
             {
               home-manager = {
                 useGlobalPkgs = true;

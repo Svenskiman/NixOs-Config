@@ -48,8 +48,7 @@ Not managed by this repo. DGX Spark serving AI models.
 │   │   ├── configuration.nix    # System config for the desktop
 │   │   ├── drives.nix
 │   │   ├── home.nix
-│   │   ├── hardware-configuration.nix
-│   │   └── secrets.yaml
+│   │   └── hardware-configuration.nix
 │   ├── hyperion/
 │   │   ├── configuration.nix    # System config for the server
 │   │   ├── home.nix
