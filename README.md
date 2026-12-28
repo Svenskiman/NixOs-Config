@@ -162,7 +162,6 @@ Not managed by this repo. DGX Spark serving AI models.
 │           └── targets/         # Per-app colour file generators
 │
 └── assets/
-    ├── icons/                   # SVG/JPG icons used in desktop configs
     ├── readme/                  # README screenshots
     └── wallpapers/              # Per-theme wallpapers
 ```
