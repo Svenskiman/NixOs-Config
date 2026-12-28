@@ -93,10 +93,7 @@ Not managed by this repo. DGX Spark serving AI models.
 │   │   │   ├── hyprlock.nix     # PAM service for Hyprlock
 │   │   │   ├── display-manager.nix
 │   │   │   ├── portals.nix
-│   │   │   ├── flatpak.nix      # Flatpak apps via nix-flatpak
-│   │   │   └── ai/
-│   │   │       ├── default.nix
-│   │   │       └── model-schema.nix  # myModules.ai.remote options
+│   │   │   └── flatpak.nix      # Flatpak apps via nix-flatpak
 │   │   └── servers/
 │   │       ├── default.nix
 │   │       └── games/
