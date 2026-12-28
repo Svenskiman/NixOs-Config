@@ -99,7 +99,7 @@
           system = "x86_64-linux";
           modules = [
             ./hosts/behemoth/configuration.nix
-            home-manager.nixosModules.default
+            home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
             silentSDDM.nixosModules.default
             sops-nix.nixosModules.sops
