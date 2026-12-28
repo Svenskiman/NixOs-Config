@@ -10,7 +10,6 @@
     ./../../modules/system/default.nix
     ./../../modules/system/services/flatpak.nix
     ./../../modules/system/services/display-manager.nix
-    ./../../modules/system/services/ai
   ];
 
   networking.hostName = "behemoth";
@@ -30,20 +29,6 @@
     bluetooth.enable = true;
     audio.enable = true;
     docker.enable = true;
-
-    ai = {
-
-      # DGX Spark box
-      remote = {
-        enable = true;
-        displayName = "Keats";
-        baseURL = "http://keats:8000/v1";
-        modelId = "qwen";
-        modelName = "Qwen3.5 122B";
-        contextLength = 262144;
-        maxOutputTokens = 32768;
-      };
-    };
 
     displayManager.sddm.enable = true;
     fonts.enable = true;
@@ -98,10 +83,6 @@
       enable = true;
       openFirewall = false;
     };
-  };
-
-  sops = {
-    defaultSopsFile = ./secrets.yaml;
   };
 
   system.stateVersion = "26.05";

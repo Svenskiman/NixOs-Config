@@ -10,6 +10,5 @@
     ./services
     ./servers
     ./networking
-    ./secrets.nix
   ];
 }

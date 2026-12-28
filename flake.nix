@@ -77,7 +77,6 @@
             ./hosts/beelzebub/configuration.nix
             home-manager.nixosModules.home-manager
             silentSDDM.nixosModules.default
-            sops-nix.nixosModules.sops
             {
               home-manager = {
                 useGlobalPkgs = true;
@@ -99,10 +98,9 @@
           system = "x86_64-linux";
           modules = [
             ./hosts/behemoth/configuration.nix
-            home-manager.nixosModules.default
+            home-manager.nixosModules.home-manager
             nix-flatpak.nixosModules.nix-flatpak
             silentSDDM.nixosModules.default
-            sops-nix.nixosModules.sops
             {
               home-manager = {
                 useGlobalPkgs = true;

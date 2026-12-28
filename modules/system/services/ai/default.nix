@@ -1,7 +1,0 @@
-{ ... }:
-
-{
-  imports = [
-    ./model-schema.nix
-  ];
-}

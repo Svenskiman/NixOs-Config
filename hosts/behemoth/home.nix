@@ -98,7 +98,6 @@
 
     # Desktop environment
     desktop.enable = true;
-    eww.enable = false;
     quickshell.enable = true;
 
     # Dev environment
@@ -110,7 +109,7 @@
     };
 
     # Games
-    prismlauncher.enable = true;
+    gaming.enable = true;
 
     # Scripts
     scripts = {
