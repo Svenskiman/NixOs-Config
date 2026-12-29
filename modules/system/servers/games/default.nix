@@ -5,5 +5,6 @@
     ./minecraft.nix
     ./valheim.nix
     ./palworld.nix
+    ./cli.nix
   ];
 }

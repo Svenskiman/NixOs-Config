@@ -10,7 +10,7 @@
     virtualisation.oci-containers.containers = {
 
       palworld-da-bois = {
-        image = "thijsvanloef/palworld-server-docker:latest";
+        image = "thijsvanloef/palworld-server-docker@sha256:ca18aa7ee82d4a0aaa52cbba4437633bf7cf3dda67bf570188c71d232374f6c3";
         autoStart = false;
         ports = [
           "8211:8211/udp"

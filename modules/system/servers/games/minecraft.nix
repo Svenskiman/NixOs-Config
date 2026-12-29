@@ -58,7 +58,7 @@ in
       virtualisation.oci-containers.containers = {
 
         mc-friends = {
-          image = "itzg/minecraft-server:latest";
+          image = "itzg/minecraft-server@sha256:2e7c7b7641a8f30e70fa8d357bc2ad1c029cb56c93ca7f39af08713166c755ca";
           autoStart = false;
           ports = [ "38079:25565" ];
           volumes = [
@@ -69,9 +69,9 @@ in
             EULA = "TRUE";
             TYPE = "PAPER";
             VERSION = "26.1.2";
-            MEMORY = "8G";
+            MEMORY = "6G";
             SPAWN_PROTECTION = "0";
-            VIEW_DISTANCE = "16";
+            VIEW_DISTANCE = "10";
             MODE = "survival";
             DIFFICULTY = "normal";
             USE_AIKAR_FLAGS = "true";
@@ -84,11 +84,12 @@ in
           extraOptions = [
             "--network=mc-friends-net"
             "--network-alias=mc-friends"
+            "--memory=8g"
           ];
         };
 
         mc-friends-backup = {
-          image = "itzg/mc-backup:latest";
+          image = "itzg/mc-backup@sha256:085e2da59e4906782a9e5a27afe9c1b7d9e9655c9fbf34350d6e91a9895d6814";
           autoStart = false;
           dependsOn = [ "mc-friends" ];
           volumes = [
@@ -125,7 +126,7 @@ in
     (lib.mkIf cfg.fahare.enable {
 
       virtualisation.oci-containers.containers.mc-fahare = {
-        image = "itzg/minecraft-server:latest";
+        image = "itzg/minecraft-server@sha256:2e7c7b7641a8f30e70fa8d357bc2ad1c029cb56c93ca7f39af08713166c755ca";
         autoStart = false;
         ports = [ "25566:25565" ];
         volumes = [ "${fahareDataDir}:/data" ];
@@ -133,10 +134,10 @@ in
           EULA = "TRUE";
           TYPE = "PAPER";
           VERSION = "26.1.2"; # Fahare supports up to 26.1.x
-          MEMORY = "16G";
+          MEMORY = "6G";
           MODRINTH_PROJECTS = "fahare";
           SPAWN_PROTECTION = "0";
-          VIEW_DISTANCE = "16";
+          VIEW_DISTANCE = "10";
           MODE = "survival";
           # Fahare enables hardcore hearts itself when difficulty is hard.
           # Don't set HARDCORE (vanilla) or SEED (Fahare would reuse it on every reset).
@@ -148,7 +149,7 @@ in
           ENFORCE_WHITELIST = "true";
           WHITELIST = "BodaciosBaryonyx,H2ouk,Charung,lord_slippy,Truhero123,westernengine04,Mabbs_";
         };
-        extraOptions = [ "--stop-timeout=60" ];
+        extraOptions = [ "--memory=8g" "--stop-timeout=60" ];
       };
 
       # Ensure the data dir is owned by shrike (Docker would otherwise create it as root),
