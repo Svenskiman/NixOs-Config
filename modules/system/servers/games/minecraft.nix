@@ -71,7 +71,7 @@ in
             VERSION = "26.1.2";
             MEMORY = "6G";
             SPAWN_PROTECTION = "0";
-            VIEW_DISTANCE = "16";
+            VIEW_DISTANCE = "10";
             MODE = "survival";
             DIFFICULTY = "normal";
             USE_AIKAR_FLAGS = "true";
@@ -137,7 +137,7 @@ in
           MEMORY = "6G";
           MODRINTH_PROJECTS = "fahare";
           SPAWN_PROTECTION = "0";
-          VIEW_DISTANCE = "16";
+          VIEW_DISTANCE = "10";
           MODE = "survival";
           # Fahare enables hardcore hearts itself when difficulty is hard.
           # Don't set HARDCORE (vanilla) or SEED (Fahare would reuse it on every reset).
