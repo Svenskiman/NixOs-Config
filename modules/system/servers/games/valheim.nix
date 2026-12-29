@@ -37,6 +37,7 @@
           ];
         };
         extraOptions = [
+          "--memory=8g"
           "--cap-add=sys_nice"
           "--stop-timeout=120"
         ];

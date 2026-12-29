@@ -69,7 +69,7 @@ in
             EULA = "TRUE";
             TYPE = "PAPER";
             VERSION = "26.1.2";
-            MEMORY = "8G";
+            MEMORY = "6G";
             SPAWN_PROTECTION = "0";
             VIEW_DISTANCE = "16";
             MODE = "survival";
@@ -84,6 +84,7 @@ in
           extraOptions = [
             "--network=mc-friends-net"
             "--network-alias=mc-friends"
+            "--memory=8g"
           ];
         };
 
@@ -133,7 +134,7 @@ in
           EULA = "TRUE";
           TYPE = "PAPER";
           VERSION = "26.1.2"; # Fahare supports up to 26.1.x
-          MEMORY = "16G";
+          MEMORY = "6G";
           MODRINTH_PROJECTS = "fahare";
           SPAWN_PROTECTION = "0";
           VIEW_DISTANCE = "16";
@@ -148,7 +149,7 @@ in
           ENFORCE_WHITELIST = "true";
           WHITELIST = "BodaciosBaryonyx,H2ouk,Charung,lord_slippy,Truhero123,westernengine04,Mabbs_";
         };
-        extraOptions = [ "--stop-timeout=60" ];
+        extraOptions = [ "--memory=8g" "--stop-timeout=60" ];
       };
 
       # Ensure the data dir is owned by shrike (Docker would otherwise create it as root),
