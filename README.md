@@ -137,7 +137,6 @@ Not managed by this repo. DGX Spark serving AI models.
 │       │   ├── default.nix
 │       │   ├── direnv.nix
 │       │   ├── neovim/          # LazyVim config (neovim.nix, config/, plugins/)
-│       │   ├── opencode/        # OpenCode AI coding agent
 │       │   └── tmux.nix
 │       ├── scripts/
 │       │   ├── default.nix

@@ -15,7 +15,6 @@
     ./targets/hyprlock.nix
     ./targets/share-picker.nix
     ./targets/neovim.nix
-    ./targets/opencode.nix
     ./targets/nautilus.nix
     ./targets/wallpaper.nix
   ];

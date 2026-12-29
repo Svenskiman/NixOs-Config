@@ -103,10 +103,6 @@
     # Dev environment
     direnv.enable = true;
     neovim.enable = true;
-    opencode = {
-      enable = true;
-      jetbrains.enable = true;
-    };
 
     # Games
     gaming.enable = true;
