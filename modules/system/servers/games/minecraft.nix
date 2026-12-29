@@ -58,7 +58,7 @@ in
       virtualisation.oci-containers.containers = {
 
         mc-friends = {
-          image = "itzg/minecraft-server:latest";
+          image = "itzg/minecraft-server@sha256:2e7c7b7641a8f30e70fa8d357bc2ad1c029cb56c93ca7f39af08713166c755ca";
           autoStart = false;
           ports = [ "38079:25565" ];
           volumes = [
@@ -89,7 +89,7 @@ in
         };
 
         mc-friends-backup = {
-          image = "itzg/mc-backup:latest";
+          image = "itzg/mc-backup@sha256:085e2da59e4906782a9e5a27afe9c1b7d9e9655c9fbf34350d6e91a9895d6814";
           autoStart = false;
           dependsOn = [ "mc-friends" ];
           volumes = [
@@ -126,7 +126,7 @@ in
     (lib.mkIf cfg.fahare.enable {
 
       virtualisation.oci-containers.containers.mc-fahare = {
-        image = "itzg/minecraft-server:latest";
+        image = "itzg/minecraft-server@sha256:2e7c7b7641a8f30e70fa8d357bc2ad1c029cb56c93ca7f39af08713166c755ca";
         autoStart = false;
         ports = [ "25566:25565" ];
         volumes = [ "${fahareDataDir}:/data" ];
