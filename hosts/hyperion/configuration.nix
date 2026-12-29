@@ -38,6 +38,12 @@
     docker.enable = true;
     secrets.enable = true;
 
+    nixGc = {
+      enable = true;
+      keepGenerations = 3;
+      schedule = "Mon 03:15";
+    };
+
     # Dockerized servers
     servers = {
       games = {
