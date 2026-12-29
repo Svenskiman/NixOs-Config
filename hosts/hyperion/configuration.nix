@@ -49,6 +49,7 @@
         };
         valheim.enable = true;
         palworld.enable = true;
+        cli.enable = true;
       };
     };
   };
